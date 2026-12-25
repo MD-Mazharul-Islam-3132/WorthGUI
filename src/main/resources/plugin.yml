@@ -1,0 +1,20 @@
+name: WorthGUI
+version: 1.4.0
+main: com.example.worthgui.WorthGUI
+api-version: '26.1.2'
+description: Shows the EssentialsX worth.yml price list in a paged chest GUI
+softdepend: [floodgate]
+loadbefore: [Essentials]   # so /worth is registered by this plugin first
+
+commands:
+  worth:
+    description: Opens the item worth menu, or shows an item's price
+    usage: /worth [item|hand|search [term]|reload]
+
+permissions:
+  worthgui.use:
+    description: Allows using /worth
+    default: true
+  worthgui.reload:
+    description: Allows /worth reload
+    default: op
